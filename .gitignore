@@ -1,0 +1,28 @@
+# --- 機密情報（絶対にコミットしない） ---
+.env
+.env.*
+!.env.example
+*.key
+secrets/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# 生成物・作業ファイル
+output/
+work/
+*.log
+
+# モデル・キャッシュ（MinerU等を後で使う場合）
+models/
+.cache/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store

@@ -1,0 +1,19 @@
+# 抽出・描画（画像切り出し）
+pymupdf>=1.28
+# 翻訳（Claude API）
+anthropic>=0.40
+python-dotenv>=1.0
+# フォントサブセット等のユーティリティ（任意）
+fonttools>=4.50
+# pdfplumber は表構造の検討用（任意）
+pdfplumber>=0.11
+
+# --- 高精度バックエンド mineru（任意・重い: torch＋モデル2.5GB）---
+# 数式=LaTeX / 表=レイアウト検出＋HTML。使う場合のみ:
+#   pip install "mineru[core]"
+#   MINERU_MODEL_SOURCE=huggingface mineru-models-download -s huggingface -m pipeline
+
+# --- 描画は Node/Chromium (puppeteer) + KaTeX(数式) を使用 ---
+# 注意: Apple Silicon では arm64 の node が必要（Rosetta の x64 node だと Chromium がハングする）
+#   brew install node          # /opt/homebrew/bin/node (arm64)
+#   npm install                # puppeteer(arm64 Chrome自動DL) と katex を取得

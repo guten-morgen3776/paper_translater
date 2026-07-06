@@ -1,0 +1,1 @@
+{"name":"paper-translater-render","version":"1.0.0","private":true,"description":"HTML->PDF render step (Chromium via puppeteer)","dependencies":{"katex":"^0.17.0","puppeteer":"^25.3.0"}}
